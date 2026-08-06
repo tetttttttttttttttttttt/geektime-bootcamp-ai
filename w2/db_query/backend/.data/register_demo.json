@@ -1,0 +1,1 @@
+{"url":"mysql://root:123456@localhost:3306/db_query_demo","dbType":"mysql","description":"local MySQL demo database for export feature"}

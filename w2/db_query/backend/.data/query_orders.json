@@ -1,0 +1,1 @@
+{"sql":"SELECT id, customer_id, product, amount, status, ordered_at FROM orders ORDER BY id"}
