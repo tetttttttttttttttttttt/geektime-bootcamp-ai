@@ -29,11 +29,6 @@ test.db
 .vscode
 .vite
 
-# AI tool runtime
-.chats/
-.specify/
-.cursor/
-
 # IDE
 .idea/
 
